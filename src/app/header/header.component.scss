@@ -1,0 +1,80 @@
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+
+  h1{
+    color: mediumpurple;
+    margin: 0;
+    font-size: 40px ;
+    a{
+      color: blueviolet;
+      text-decoration: none;
+    }
+  }
+
+  .search-list{
+    position: absolute;
+    top: 40px;
+    z-index: 10;
+    display: list-item;
+    border: 1px solid #ddd;
+    background-color: #fff;
+    width: 300px;
+
+    li{
+      padding: 5px;
+      border: 1px solid #ddd;
+
+      a{
+        cursor: pointer;
+        color: blueviolet;
+      }
+    }
+  }
+
+
+
+  button{
+    color: blueviolet;
+    border: 1px solid blueviolet;
+    height: 39px;
+
+  }
+
+  .nav-search{
+      flex: 1;
+      display: flex;
+      margin-left: 5%;
+      margin-right: 5%;
+      margin-top:  5px;
+
+      input {
+        flex: 1;
+        color: blueviolet;
+        border: 1px solid;
+        height: 35px;
+        border-right: none;
+      }
+    }
+
+  ul{
+    display: inline-flex;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    li{
+      padding-left: 15px;
+      padding-top: 15px;
+      a{
+        text-decoration: none;
+        color: blueviolet;
+      }
+    }
+  }
+
+}
+
+
+
+

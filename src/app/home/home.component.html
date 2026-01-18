@@ -1,0 +1,49 @@
+@if(popularProducts.length > 1){
+  <div style="width: auto; margin-top: 1rem; display: flex;justify-content: center;height: 400px;">
+  <div style="width: 50rem; height: 50rem">
+<ngb-carousel
+  [interval]="3000"
+  [pauseOnHover]="true"
+  [wrap]="true"
+  [keyboard]="true">
+  @for(carouselItem of popularProducts; track carouselItem.id; let i = $index) {
+    <ng-template ngbSlide>
+        <div class="picsum-img-wrapper" style="height: 400px; display: flex; justify-content: center">
+          <img [src]="carouselItem.image" alt="Slide {{ i + 1 }}" style="height: 400px" class="d-block">
+        </div>
+        <div class="carousel-caption">
+          <h3>{{carouselItem.name}}</h3>
+          <p>{{carouselItem.description}}</p>
+        </div>
+
+    </ng-template>
+  }
+</ngb-carousel>
+  </div>
+  </div>
+}
+<div class="product-list-wrapper">
+  <h1>Trendy Products</h1>
+  <div class="row">
+    @for(item of trendyProducts; track item){
+      <div class="col-sm-3">
+        <div class="product-item">
+          <img src="{{item.image}}">
+        </div>
+        <div class="product-details">
+          <h6 class="name-head">{{item.name}}</h6>
+          <div class="product-price">
+            <h6>Price: {{item.price}}</h6>
+          </div>
+          <div class="product-color">
+            <h6>Color: {{item.color}}</h6>
+          </div>
+          <div class="product-footer">
+            <a href="">View Details</a><br>
+            <a href="">Add to the Cart</a>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>

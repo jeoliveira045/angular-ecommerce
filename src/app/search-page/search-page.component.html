@@ -1,0 +1,14 @@
+@for(searchResult of searchResults; track searchResult){
+  <div class="row search-item">
+    <div class="col-sm-2">
+      <img src="{{searchResult.image}}"  alt="{{searchResult.name}}">
+    </div>
+    <div class="col-sm-8 details">
+      <h6>{{searchResult.name}}</h6>
+      <p><b>Price: {{searchResult.price}}</b></p>
+      <p><span>Color: {{searchResult.color}}</span><span>Category: {{searchResult.category}}</span></p>
+      <p>{{searchResult.description}}</p>
+    </div>
+  </div>
+}
+

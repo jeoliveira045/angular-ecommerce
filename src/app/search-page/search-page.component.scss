@@ -1,0 +1,26 @@
+.search-item{
+
+  width: 800px;
+  margin: 25px auto;
+  border: 1px solid #ddd;
+  padding-top: 13px;
+
+  h6{
+    color: blueviolet;
+    font-size: 1.5rem;
+  }
+
+  img{
+    width: 100%;
+    object-fit: contain;
+    height: 150px
+  }
+
+  p {
+    margin-bottom: 5px;
+  }
+
+  span {
+    margin-right: 10px;
+  }
+}

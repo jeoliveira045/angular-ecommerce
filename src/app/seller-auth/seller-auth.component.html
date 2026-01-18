@@ -1,0 +1,50 @@
+<div class="seller-auth">
+  @if(showLogin){
+    <div class="sign-up">
+      <h1>Seller Login</h1>
+      <p>{{authError}}</p>
+      <form #sellerSignUp="ngForm" (ngSubmit)="login(sellerSignUp.value)" class="common-form">
+        <input
+          type="text"
+          class="form-input"
+          placeholder="Enter Email"
+          ngModel
+          name="email">
+        <input
+          type="password"
+          class="form-input"
+          placeholder="Enter Password"
+          ngModel
+          name="password">
+        <button class="form-button">Login</button>
+        <a class="auth-toggle-link" (click)="openSignUp()">Don't you have a account? Click here to sign up!</a>
+      </form>
+    </div>
+  } @else {
+    <div class="sign-up">
+      <h1>Seller sign-up</h1>
+      <form #sellerSignUp="ngForm" (ngSubmit)="signUp(sellerSignUp.value)" class="common-form">
+        <input
+          type="text"
+          class="form-input"
+          placeholder="Enter Name"
+          ngModel
+          name="name">
+        <input
+          type="password"
+          class="form-input"
+          placeholder="Enter Password"
+          ngModel
+          name="password">
+        <input
+          type="text"
+          class="form-input"
+          placeholder="Enter Email"
+          ngModel
+          name="email">
+        <button class="form-button">Sign Up</button>
+        <a class="auth-toggle-link" (click)="openLogin()">Already have a account? Click here for login</a>
+      </form>
+    </div>
+  }
+</div>

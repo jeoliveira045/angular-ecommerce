@@ -1,0 +1,35 @@
+<div class="product-list">
+  <h1>Product List</h1>
+  <p class="message-p">{{productMessage}}</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Image</th>
+        <th>Name of the product</th>
+        <th>Price</th>
+        <th>Color</th>
+        <th>Category</th>
+        <th>Description</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (item of productList; track item.id) {
+        <tr>
+          <td><img src="{{item.image}}" width="200" alt="{{item.description}}"></td>
+          <td>{{item.name}}</td>
+          <td>{{item.price}}</td>
+          <td>{{item.color}}</td>
+          <td>{{item.category}}</td>
+          <td>{{item.description}}</td>
+
+          <td>
+            <fa-icon (click)="deleteProduct(item.id!!)" [icon]="trashIcon"></fa-icon>
+            <a routerLink="/seller-update-product/{{item.id}}"><fa-icon [icon]="editIcon"></fa-icon></a>
+          </td>
+        </tr>
+      }
+
+    </tbody>
+  </table>
+</div>
